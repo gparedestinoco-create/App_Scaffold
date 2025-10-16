@@ -1,0 +1,47 @@
+<p style="color: green"><%= notice %></p>
+
+<h1>Estudiante</h1>
+
+<div>
+  <p>
+    <strong>Nombres:</strong>
+    <%= @estudiante.nombres %>
+  </p>
+
+  <p>
+    <strong>Apellidos:</strong>
+    <%= @estudiante.apellidos %>
+  </p>
+
+  <p>
+    <strong>Carrera:</strong>
+    <%= @estudiante.carrera %>
+  </p>
+
+  <p>
+    <strong>Carnet:</strong>
+    <%= @estudiante.carnet %>
+  </p>
+
+  <p>
+    <strong>Fecha de nacimiento:</strong>
+    <%= @estudiante.fecha_de_nacimiento %>
+  </p>
+
+  <p>
+    <strong>Edad:</strong>
+    <%= @estudiante.edad %>
+  </p>
+
+  <p>
+    <strong>Celular:</strong>
+    <%= @estudiante.celular %>
+  </p>
+</div>
+
+<div>
+  <%= link_to "Edit this estudiante", edit_estudiante_path(@estudiante) %> |
+  <%= link_to "Back to estudiantes", estudiantes_path %>
+
+  <%= button_to "Destroy this estudiante", @estudiante, method: :delete %>
+</div>
